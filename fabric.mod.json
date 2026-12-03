@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pay-explosion",
+  "version": "${version}",
+  "name": "Pay Explosion",
+  "description": "Plays an on-screen explosion when someone pays you money. Bigger payment, bigger explosion.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.payexplosion.PayExplosionClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
